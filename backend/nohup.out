@@ -1,0 +1,221 @@
+Recording duration: 1325.0 minutes (2650 epochs)
+
+=== Looking for matching hypnogram file ===
+
+=== Searching for hypnogram for a0772a78040648fa9dddf76d2fa13e0f_SC4001E0-PSG.edf ===
+✅ Found known hypnogram file at: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+
+Attempting to load hypnogram from: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+
+Reading hypnogram from: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+Found 154 annotations in EDF file
+Created hypnogram with 2650 epochs
+Stage distribution: {0: 1997, 1: 58, 2: 250, 3: 220, 4: 125}
+✅ Successfully loaded hypnogram with 2650 epochs
+Aligned hypnogram to 2650 epochs (PSG length)
+Stage counts: {0: 1997, 1: 58, 2: 250, 3: 220, 4: 125}
+Stage percentages: {0: 75.35849056603774, 1: 2.188679245283019, 2: 9.433962264150944, 3: 8.30188679245283, 4: 4.716981132075472}
+INFO:     127.0.0.1:53964 - "POST /analyze/sleep HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'api/sleep.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [53543]
+INFO:     Started server process [54163]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+✅ TinySleepNet model loaded.
+✅ Emotion model loaded: {'in_channels': 7, 'num_classes': 2, 'checkpoint': 'models/emotional_CNN_LSTM_Attn_best.pth'}
+Extracting EDF parameters from uploads/testuser/0e52dc10ea384e73ac4c8e41d832c946_SC4001E0-PSG.edf...
+Setting channel info structure...
+/Users/noel/Downloads/Chroo/backend/api/sleep.py:511: RuntimeWarning: Channels contain different highpass filters. Highest filter setting will be stored.
+  raw = mne.io.read_raw_edf(edf_path, preload=True)
+/Users/noel/Downloads/Chroo/backend/api/sleep.py:511: RuntimeWarning: Channels contain different lowpass filters. Lowest filter setting will be stored.
+  raw = mne.io.read_raw_edf(edf_path, preload=True)
+/Users/noel/Downloads/Chroo/backend/api/sleep.py:511: RuntimeWarning: Highpass cutoff frequency 16.0 is greater than lowpass cutoff frequency 0.7, setting values to 0 and Nyquist.
+  raw = mne.io.read_raw_edf(edf_path, preload=True)
+Creating raw.info structure...
+Reading 0 ... 7949999  =      0.000 ... 79499.990 secs...
+NOTE: pick_channels() is a legacy function. New code should use inst.pick(...).
+Recording duration: 1325.0 minutes (2650 epochs)
+
+=== Looking for matching hypnogram file ===
+
+=== Searching for hypnogram for 0e52dc10ea384e73ac4c8e41d832c946_SC4001E0-PSG.edf ===
+✅ Found known hypnogram file at: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+
+Attempting to load hypnogram from: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+
+Reading hypnogram from: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+No sleep stage annotations found in the expected format
+No valid hypnogram found, using model predictions
+INFO:     127.0.0.1:54430 - "POST /analyze/sleep HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'api/sleep.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [54163]
+INFO:     Started server process [54576]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+✅ TinySleepNet model loaded.
+✅ Emotion model loaded: {'in_channels': 7, 'num_classes': 2, 'checkpoint': 'models/emotional_CNN_LSTM_Attn_best.pth'}
+Extracting EDF parameters from uploads/testuser/6298efb06b244875ad9a9d849760bd89_SC4001E0-PSG.edf...
+Setting channel info structure...
+/Users/noel/Downloads/Chroo/backend/api/sleep.py:511: RuntimeWarning: Channels contain different highpass filters. Highest filter setting will be stored.
+  raw = mne.io.read_raw_edf(edf_path, preload=True)
+/Users/noel/Downloads/Chroo/backend/api/sleep.py:511: RuntimeWarning: Channels contain different lowpass filters. Lowest filter setting will be stored.
+  raw = mne.io.read_raw_edf(edf_path, preload=True)
+/Users/noel/Downloads/Chroo/backend/api/sleep.py:511: RuntimeWarning: Highpass cutoff frequency 16.0 is greater than lowpass cutoff frequency 0.7, setting values to 0 and Nyquist.
+  raw = mne.io.read_raw_edf(edf_path, preload=True)
+Creating raw.info structure...
+Reading 0 ... 7949999  =      0.000 ... 79499.990 secs...
+NOTE: pick_channels() is a legacy function. New code should use inst.pick(...).
+Recording duration: 1325.0 minutes (2650 epochs)
+
+=== Looking for matching hypnogram file ===
+
+=== Searching for hypnogram for 6298efb06b244875ad9a9d849760bd89_SC4001E0-PSG.edf ===
+✅ Found known hypnogram file at: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+
+Attempting to load hypnogram from: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+
+Reading hypnogram from: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+No sleep stage annotations found in the expected format
+No valid hypnogram found, using model predictions
+INFO:     127.0.0.1:54972 - "POST /analyze/sleep HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'api/sleep.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [54576]
+Process SpawnProcess-10:
+Traceback (most recent call last):
+  File "/opt/anaconda3/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/anaconda3/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+    await self._serve(sockets)
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+    config.load()
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+    self.loaded_app = import_from_string(self.app)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/noel/Downloads/Chroo/backend/main.py", line 6, in <module>
+    from api.sleep import router as sleep_router
+  File "/Users/noel/Downloads/Chroo/backend/api/sleep.py", line 834
+    if not matches:
+    ^^
+SyntaxError: expected 'except' or 'finally' block
+WARNING:  WatchFiles detected changes in 'api/sleep.py'. Reloading...
+Process SpawnProcess-11:
+Traceback (most recent call last):
+  File "/opt/anaconda3/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/anaconda3/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+    await self._serve(sockets)
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+    config.load()
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+    self.loaded_app = import_from_string(self.app)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/noel/Downloads/Chroo/backend/main.py", line 6, in <module>
+    from api.sleep import router as sleep_router
+  File "/Users/noel/Downloads/Chroo/backend/api/sleep.py", line 826
+    try:
+IndentationError: unexpected indent
+WARNING:  WatchFiles detected changes in 'api/sleep.py'. Reloading...
+INFO:     Started server process [55090]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+✅ TinySleepNet model loaded.
+✅ Emotion model loaded: {'in_channels': 7, 'num_classes': 2, 'checkpoint': 'models/emotional_CNN_LSTM_Attn_best.pth'}
+Extracting EDF parameters from uploads/testuser/2c64e489c44d4b3d8a3c55a11729238a_SC4001E0-PSG.edf...
+Setting channel info structure...
+/Users/noel/Downloads/Chroo/backend/api/sleep.py:511: RuntimeWarning: Channels contain different highpass filters. Highest filter setting will be stored.
+  raw = mne.io.read_raw_edf(edf_path, preload=True)
+/Users/noel/Downloads/Chroo/backend/api/sleep.py:511: RuntimeWarning: Channels contain different lowpass filters. Lowest filter setting will be stored.
+  raw = mne.io.read_raw_edf(edf_path, preload=True)
+/Users/noel/Downloads/Chroo/backend/api/sleep.py:511: RuntimeWarning: Highpass cutoff frequency 16.0 is greater than lowpass cutoff frequency 0.7, setting values to 0 and Nyquist.
+  raw = mne.io.read_raw_edf(edf_path, preload=True)
+Creating raw.info structure...
+Reading 0 ... 7949999  =      0.000 ... 79499.990 secs...
+NOTE: pick_channels() is a legacy function. New code should use inst.pick(...).
+WARNING:  WatchFiles detected changes in 'main.py'. Reloading...
+INFO:     Shutting down
+Recording duration: 1325.0 minutes (2650 epochs)
+
+=== Looking for matching hypnogram file ===
+
+=== Searching for hypnogram for 2c64e489c44d4b3d8a3c55a11729238a_SC4001E0-PSG.edf ===
+✅ Found known hypnogram file at: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+
+Attempting to load hypnogram from: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+
+Reading hypnogram from: /Users/noel/Downloads/Chroo/data/hypno_data/SC4001EC-Hypnogram.edf
+Main sleep period: 0.0 - 0.0 minutes
+Warning: No sleep stages found in the main sleep period
+No valid hypnogram found, using model predictions
+INFO:     127.0.0.1:55379 - "POST /analyze/sleep HTTP/1.1" 200 OK
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [55090]
+INFO:     Started server process [55465]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [55465]
+INFO:     Stopping reloader process [50291]

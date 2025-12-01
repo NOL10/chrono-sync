@@ -1,0 +1,146 @@
+/* AnalysisPage.css */
+
+/* Header Styles */
+.analysis-header {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.analysis-header h1 {
+  color: #343a40;
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.analysis-header .subtitle {
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin: 0.5rem 0 0;
+}
+
+/* Personal Tip Component */
+.personal-tip {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #d4a254;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.personal-tip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.personal-tip.high {
+  border-left-color: #dc3545;
+}
+
+.personal-tip.medium {
+  border-left-color: #ffc107;
+}
+
+.tip-icon {
+  font-size: 1.5rem;
+  margin-top: 0.25rem;
+}
+
+.personal-tip h4 {
+  margin: 0 0 0.5rem;
+  color: #343a40;
+  font-size: 1.1rem;
+}
+
+.personal-tip p {
+  margin: 0;
+  color: #495057;
+  line-height: 1.5;
+}
+
+/* Wave Animation */
+.wave {
+  display: inline-block;
+  animation: wave 2s infinite;
+  transform-origin: 70% 70%;
+}
+
+@keyframes wave {
+  0% { transform: rotate(0deg); }
+  10% { transform: rotate(14deg); }
+  20% { transform: rotate(-8deg); }
+  30% { transform: rotate(14deg); }
+  40% { transform: rotate(-4deg); }
+  50% { transform: rotate(10deg); }
+  60% { transform: rotate(0deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Risk Alert Section */
+.risk-alert-section {
+  margin-bottom: 2rem;
+}
+
+.risk-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.risk-card {
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 500;
+  background: #fff8f8;
+  border-left: 4px solid #dc3545;
+}
+
+.risk-card.high {
+  border-left-color: #dc3545;
+  background: #fff5f5;
+}
+
+.risk-card.medium {
+  border-left-color: #ffc107;
+  background: #fffcf0;
+}
+
+.risk-card.low {
+  border-left-color: #17a2b8;
+  background: #f0f9fb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .analysis-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .risk-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .personal-tip {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .tip-icon {
+    margin-bottom: 0.5rem;
+  }
+}
